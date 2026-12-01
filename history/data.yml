@@ -1,7 +1,7 @@
 url: https://api.hypenow.io/v1/stats
-status: down
-code: 500
-responseTime: 3603
-lastUpdated: 2026-12-01T07:58:33.454Z
+status: up
+code: 200
+responseTime: 484
+lastUpdated: 2026-12-01T08:03:03.825Z
 startTime: 2026-11-04T11:25:35.732Z
 generator: Upptime <https://github.com/upptime/upptime>
