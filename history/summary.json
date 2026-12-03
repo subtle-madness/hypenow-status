@@ -40,17 +40,17 @@
     "url": "https://api.hypenow.io/v1/stats",
     "icon": "https://icons.duckduckgo.com/ip3/api.hypenow.io.ico",
     "slug": "data",
-    "status": "down",
-    "uptime": "99.90%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "99.82%",
-    "uptimeMonth": "99.90%",
-    "uptimeYear": "99.90%",
-    "time": 1614,
-    "timeDay": 3505,
-    "timeWeek": 2180,
-    "timeMonth": 1614,
-    "timeYear": 1614,
+    "status": "up",
+    "uptime": "99.89%",
+    "uptimeDay": "99.68%",
+    "uptimeWeek": "99.77%",
+    "uptimeMonth": "99.89%",
+    "uptimeYear": "99.89%",
+    "time": 1568,
+    "timeDay": 1941,
+    "timeWeek": 2000,
+    "timeMonth": 1568,
+    "timeYear": 1568,
     "dailyMinutesDown": {
       "2026-11-11": 5,
       "2026-11-15": 5,
@@ -61,7 +61,7 @@
       "2026-11-29": 5,
       "2026-12-01": 5,
       "2026-12-02": 5,
-      "2026-12-03": 0
+      "2026-12-03": 5
     }
   }
 ]
